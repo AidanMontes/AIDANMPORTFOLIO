@@ -1,0 +1,7 @@
+[id="S1765060396"].page {
+	min-height: var(--viewport-height);
+}
+
+[id="S1765060396"] .page-content {
+	align-items: flex-start;
+}
